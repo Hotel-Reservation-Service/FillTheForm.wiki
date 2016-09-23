@@ -6,5 +6,5 @@
 
 [home]: https://github.com/Hotel-Reservation-Service/FillTheForm/wiki
 [intro]: https://github.com/Hotel-Reservation-Service/FillTheForm/wiki/Intro
-[dialog]: https://github.com/Hotel-Reservation-Service/FillTheForm/wiki/FillTheForm-Dialog
-[configuration-file]: https://github.com/Hotel-Reservation-Service/FillTheForm/wiki/FillTheForm-Configuration-File
+[dialog]: https://github.com/Hotel-Reservation-Service/FillTheForm/wiki/Dialog
+[configuration-file]: https://github.com/Hotel-Reservation-Service/FillTheForm/wiki/Configuration-File
