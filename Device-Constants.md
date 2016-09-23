@@ -1,0 +1,4 @@
+- device_manufacturer
+- device_model
+- device_android_version
+- device_ip_address
