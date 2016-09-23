@@ -1,1 +1,1 @@
-FillTheForm is available under the Apache 2 license. See the LICENSE file for more info.
+FillTheForm is available under the Apache 2 license. See the [LICENSE](https://github.com/Hotel-Reservation-Service/FillTheForm/blob/develop/LICENSE) file for more info.
