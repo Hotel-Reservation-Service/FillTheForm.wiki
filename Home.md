@@ -1,9 +1,14 @@
 Welcome to the FillTheForm wiki!
 
-![FillTheForm Teaser](http://imgur.com/4ck3K2g.gif "FillTheForm Teaser")
+Here you will find information on how to set up and use FillTheForm. If you have any questions feel free to use Google+ community.
+
+###Useful links:
 
 droidcon Dubai 2016 presentation slides:  
 http://www.slideshare.net/jukaIM/filltheform
 
 FillTheForm Speed Test HRS Android app:  
 https://www.youtube.com/watch?v=99MNtYpOUlk&feature=youtu.be
+
+Google+ community:  
+https://plus.google.com/communities/108869510185604350151
