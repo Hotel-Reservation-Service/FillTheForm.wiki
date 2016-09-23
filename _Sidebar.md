@@ -1,4 +1,4 @@
-## Menu
+### Menu
 * [Home][home]
 * [Introduction][intro]
 * [Dialog][dialog]
