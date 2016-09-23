@@ -6,6 +6,7 @@
 * [Dialog][dialog]
 * [Configuration File][configuration-file]
   * [Random Constants][random-constants]
+* [License][license]
 
 [home]: https://github.com/Hotel-Reservation-Service/FillTheForm/wiki
 [intro]: https://github.com/Hotel-Reservation-Service/FillTheForm/wiki/Intro
@@ -14,3 +15,4 @@
 [random-constants]: https://github.com/Hotel-Reservation-Service/FillTheForm/wiki/Random-Constants
 [getting-started]: https://github.com/Hotel-Reservation-Service/FillTheForm/wiki/Getting-Started
 [how-to-use]: https://github.com/Hotel-Reservation-Service/FillTheForm/wiki/How-To-Use
+[license]: https://github.com/Hotel-Reservation-Service/FillTheForm/wiki/License
