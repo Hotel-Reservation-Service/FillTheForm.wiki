@@ -18,5 +18,5 @@ The goal is to avoid repeatable tasks but still be flexible enough to provide cu
 is an Android app that that helps you to develop and test your apps faster.
 
 1. It uses Accessibility Service to detect EditText elements + long press or focus change actions.
-2. FillTheForm [Dialog](https://github.com/Hotel-Reservation-Service/FillTheForm/wiki/FillTheForm-Dialog) enables user to switch test data context easily. Without having to redeploy the app.
-3. FillTheForm [Configuration File](https://github.com/Hotel-Reservation-Service/FillTheForm/wiki/FillTheForm-Configuration-File) enables flexible test data setup and easy sharing between team members.
+2. FillTheForm [Dialog](https://github.com/Hotel-Reservation-Service/FillTheForm/wiki/Dialog) enables user to switch test data context easily. Without having to redeploy the app.
+3. FillTheForm [Configuration File](https://github.com/Hotel-Reservation-Service/FillTheForm/wiki/Configuration-File) enables flexible test data setup and easy sharing between team members.
