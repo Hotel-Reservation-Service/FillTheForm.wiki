@@ -1,8 +1,8 @@
 # Menu
 * [Home][home]
 * [Introduction][intro]
-* [FillTheForm Dialog][dialog]
-* [FillTheForm Configuration File][configuration-file]
+* [Dialog][dialog]
+* [Configuration File][configuration-file]
 
 [home]: https://github.com/Hotel-Reservation-Service/FillTheForm/wiki
 [intro]: https://github.com/Hotel-Reservation-Service/FillTheForm/wiki/Intro
