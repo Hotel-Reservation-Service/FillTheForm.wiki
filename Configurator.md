@@ -1,4 +1,4 @@
-In **tools/FillTheFormConfiguratorOSX** folder you can find zip file that contains FillTheFormConfigurator: a simple Automator Application which helps to configure FillTheForm.
+In [tools/FillTheFormConfiguratorOSX](https://github.com/Hotel-Reservation-Service/FillTheForm/tree/develop/tools/FillTheFormConfiguratorOSX) folder you can find zip file that contains FillTheFormConfigurator: a simple Automator Application which helps to configure FillTheForm.
 
 It pushes configuration file to your Android device ('/sdcard/FillTheForm/your_file_name.xml'),
 and then tells FillTheForm to use that configuration file.
