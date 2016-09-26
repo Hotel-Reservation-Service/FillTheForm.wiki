@@ -1,1 +1,17 @@
+Dialog appears when doing a long press on EditText field. It can be moved around the screen or expanded in order to get more options.
+
+Once expanded it has following options:
+- List of available data for the selected EditText id. By clicking on each item user can change selected EditText text.
+- Close button
+- Collapse button (dialog is back to initial state)
+- Settings button; Opens FillTheForm app
+- Speed mode button; available from v0.3.0; It is used for switching between normal and fast mode.
+
+###Speed modes
+- Normal mode: User needs to do long press to select EditText.
+- Speed mode: User need to do long press only on first EditText in order to show the Dialog. When dialog is visible it is enough to change focus to another EditText. New EditText will be selected and filled with appropriate data. This enables the user move much faster through the app.
+
+###Profile selection
+When user selects the data for one profile and selects another EditText. New EditText will be filled with appropriate data from the last used profile.
+
 ![FillTheForm Teaser](http://imgur.com/4ck3K2g.gif "FillTheForm Teaser")
