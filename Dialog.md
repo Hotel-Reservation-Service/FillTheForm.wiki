@@ -17,6 +17,7 @@ Once expanded it has following options:
 
 - **Fast mode** - User need to do long press only on first EditText in order to show the Dialog. When dialog is visible it is enough to change focus to another EditText. New EditText will be selected and filled with appropriate data. This enables the user move much faster through the app.  
 ![Dialog mode fast](http://i.imgur.com/3vVjgpK.png "Dialog mode fast")
+![Dialog expanded mode fast](http://i.imgur.com/i4WORMy.png "Dialog expanded mode fast")
 
 ###Profile selection
 When user selects the data for one profile and selects another EditText. New EditText will be filled with appropriate data from the last used profile.
