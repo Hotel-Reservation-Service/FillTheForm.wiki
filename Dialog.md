@@ -7,6 +7,8 @@ Once expanded it has following options:
 - Settings button; Opens FillTheForm app
 - Speed mode button; available from v0.3.0; It is used for switching between normal and fast mode.
 
+![Dialog explained](http://i.imgur.com/uTGsXYh.png "Dialog explained")
+
 ###Speed modes
 - Normal mode: User needs to do long press to select EditText.
 - Speed mode: User need to do long press only on first EditText in order to show the Dialog. When dialog is visible it is enough to change focus to another EditText. New EditText will be selected and filled with appropriate data. This enables the user move much faster through the app.
