@@ -20,6 +20,6 @@ Once expanded it has following options:
 ![Dialog expanded mode fast](http://i.imgur.com/i4WORMy.png "Dialog expanded mode fast")
 
 ###Profile selection
-When user selects the data for one profile and selects another EditText. New EditText will be filled with appropriate data from the last used profile.
+When user uses the data from certain profile and selects another EditText: then the newly selected EditText will be filled with appropriate data from the last used profile.
 
 ![FillTheForm Teaser](http://imgur.com/4ck3K2g.gif "FillTheForm Teaser")
