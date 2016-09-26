@@ -2,7 +2,6 @@
 * [Home][home]
 * [Introduction][introduction]
 * [Getting Started][getting-started]
-* [How To Use][how-to-use]
 * [Dialog][dialog]
 * [Configuration File][configuration-file]
   * [Device Constants][device-constants]
