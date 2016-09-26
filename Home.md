@@ -15,3 +15,7 @@ https://www.youtube.com/watch?v=99MNtYpOUlk&feature=youtu.be
 
 Google+ community:  
 https://plus.google.com/communities/108869510185604350151
+
+###Quick Dialog overview
+![Dialog explained](http://i.imgur.com/uTGsXYh.png "Dialog explained")
+For more information check out the [Dialog](https://github.com/Hotel-Reservation-Service/FillTheForm/wiki/Dialog) section.
