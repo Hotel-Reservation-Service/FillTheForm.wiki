@@ -16,7 +16,7 @@ https://www.youtube.com/watch?v=99MNtYpOUlk&feature=youtu.be
 Google+ community:  
 https://plus.google.com/communities/108869510185604350151
 
-Use FillTheForm in Android Studio
+Use FillTheForm in Android Studio:  
 https://medium.com/@juka1m0/use-filltheform-in-android-studio-9d94ca2770e2#.9ayiy787l
 
 ###Quick Dialog overview
